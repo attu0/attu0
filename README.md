@@ -17,5 +17,12 @@
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" height="28"/>
   </a>
   &nbsp;
+  <a href="https://x.com/_attu_0" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" height="28"/>
+  </a>
+  &nbsp;
+  <a href="https://www.youtube.com/@AtharvMudse" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" height="28"/>
+  </a>
 </div>
 
